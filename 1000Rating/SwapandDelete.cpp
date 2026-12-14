@@ -32,14 +32,9 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
-    int t = 1;
-    cin >> t;
-
-    while (t--) {
-        string s;
-        cin>>s;
-        solve(s);
-    }
+    int a;
+    cin>>a;
+    cout<<a;
 
     return 0;
 }
